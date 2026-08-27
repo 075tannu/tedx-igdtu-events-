@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px 30px;
+    
+}
+
+header h1 {
+    margin: 0;
+    color: red;
+    font-size: 48px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top:0;
+    color: white;
+    font-size: 20px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    color: red;
+    font-size: 30px;
+    border-bottom: 2px  solid red;
+    padding-bottom: 10;
+    margin-bottom: 30px;
+}
+
+
+section > ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+section > ul > li {
+    position: relative;
+    background-color:black ;
+    
+    border-left: 4px solid red;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+
+section>ul>li:hover{
+	transform:translateX(5px);
+	box-shadow: 0 8px 20px gray;
+}
+
+section > ul > li > strong {
+    display: block;
+    font-size: 23px;
+    color: white;
+    margin-bottom: 12px;
+
+}
+
+
+section > ul > li > span {
+    display: inline-block;
+    color: red;
+    font-size: 17px;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+
+
+section > ul > li > ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+section > ul > li > ul > li {
+    margin-bottom: 8px;
+    color:lightgray;
+    font-size: 15px;
+}
+
+a {
+	display:inline-block;
+	background-color: darkred;
+    color: white;
+    font-weight: bold;
+    border-radius: 15px;
+    padding:8px 15px;
+    text-decoration: none;
+    transition: background-color 0.3ease, transform 0.3s ease;
+}
+
+
+
+a:hover{
+	transform:translateY(-2px);
+}
+
+
+section > ul > li p {
+    color: lightgrey;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size:15px;
+    line-height:1.5;
+}
+
+
+
+
+section > ul > li > ul > strong {
+    color: gold;
+    margin-top: 15px;
+}
+
+
+details {
+    margin-top: 15px;
+}
+
+summary {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+summary:hover {
+    background-color: darkred;
+}
+
+details img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    header p {
+        font-size: 17px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    section > ul > li {
+        padding: 18px;
+    }
+
+    section > ul > li > strong {
+        font-size: 20px;
+    }
+}
+
